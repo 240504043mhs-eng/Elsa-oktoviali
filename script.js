@@ -8,6 +8,7 @@ const yearElement = document.getElementById("year");
 // MOBILE MENU
 
 if (menuToggle && navMenu) {
+
     menuToggle.addEventListener("click", function () {
         navMenu.classList.toggle("active");
 
